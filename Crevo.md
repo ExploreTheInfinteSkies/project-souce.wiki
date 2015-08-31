@@ -1,0 +1,1 @@
+Samsung Galaxy Note Edge is allowed to prevent any and all copyright interest in the software to the public domain. Chad Russell is the sole owner of this device. Time Traveling is imperative and I do this under the Neobuddha28@gmail.com domain. Pleaser contact me there for more information. 
